@@ -1,0 +1,25 @@
+# CMake build files
+/build/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Compiled binaries
+/bin/
+*.exe
+*.out
+*.o
+
+# macOS system files
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+# SFML build artifacts (if you built locally)
+lib/SFML/lib/
+lib/SFML/bin/
+
+# Logs
+*.log
